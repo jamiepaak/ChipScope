@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 캡처
+captures/
+
+# 키스토어
+*.keystore
+*.jks
+
+# 빌드 출력
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Native
+.cxx/
